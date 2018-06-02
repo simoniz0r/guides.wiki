@@ -1,4 +1,4 @@
-|**[Customizing LXQt](https://github.com/simoniz0r/guides/wiki/Customizing-LXQt)**|
+|**[LXQt Customizaton](https://github.com/simoniz0r/guides/wiki/LXQt-Customizaton)**|
 |---|
 |**Required Packages**|
 |**[Qt5 Settings](https://github.com/simoniz0r/guides/wiki/LXQt-Appearance-Settings)**|
