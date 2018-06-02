@@ -1,3 +1,8 @@
+|**[Customizing LXQt](https://github.com/simoniz0r/guides/wiki/Customizing-LXQt)**|
+|---|
+|**[Required Packages](https://github.com/simoniz0r/guides/wiki/LXQt-Required-Packages)**|
+|**[Qt5 Settings](https://github.com/simoniz0r/guides/wiki/LXQt-Appearance-Settings)**|
+
 Open `Customize Look and Feel` in your menu to open `lxappearance`.  In the Widget tab, we'll select our GTK theme.  I am using [Breeze-gtk](https://www.opendesktop.org/p/1197982/) (dark version; included in Breeze-gtk download).  This theme will apply to pretty much all applications that we run on our system.
 
 On the same tab just below the preview of the selected GTK theme is the font setting for GTK apps.  We'll want to make sure we used the same font as above.
