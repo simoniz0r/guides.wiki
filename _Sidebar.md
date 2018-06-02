@@ -8,6 +8,6 @@
 </details>
 <br/>
 
-[openSUSE Tumbleweed](https://github.com/simoniz0r/guides/wiki/Tumbleweed)
+[Tumbleweed Start Guide](https://github.com/simoniz0r/guides/wiki/Tumbleweed)
 
 [simonizor.net](https://www.simonizor.net)
