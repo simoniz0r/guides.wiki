@@ -2,7 +2,7 @@
 |---|
 |**[Required Packages](https://github.com/simoniz0r/guides/wiki/LXQt-Required-Packages)**|
 |**Qt5 Settings**|
-|**[GTK Settings](https://github.com/simoniz0r/guides/wiki/GTK-Settings)**|
+|**[GTK Settings](https://github.com/simoniz0r/guides/wiki/LXQt-GTK-Settings)**|
 
 Open up the `LXQt Configuration Center` app and then open up `Appearance`.
 
