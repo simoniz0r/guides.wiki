@@ -11,7 +11,7 @@ obconf-qt - (optional) a nicer looking Openbox GUI config
 
 ## [LXQt Qt5 Settings](https://github.com/simoniz0r/guides/wiki/LXQt-Appearance-Settings)
 
-## [GTK Settings](https://github.com/simoniz0r/guides/wiki/lxappearance)
+## [GTK Settings](https://github.com/simoniz0r/guides/wiki/GTK-Settings)
 
 ## Screenshots:
 
