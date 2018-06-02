@@ -1,5 +1,3 @@
-# LXQt's Appearance settings
-
 Open up the `LXQt Configuration Center` app and then open up `Appearance`.
 
 <details> 
