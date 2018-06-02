@@ -1,3 +1,8 @@
+|**[Customizing LXQt](https://github.com/simoniz0r/guides/wiki/Customizing-LXQt)**|
+|---|
+|**[Qt5 Settings](https://github.com/simoniz0r/guides/wiki/LXQt-Appearance-Settings)**|
+|**[GTK Settings](https://github.com/simoniz0r/guides/wiki/GTK-Settings)**|
+
 * lxqt - metapackage that provides entire LXQt DE which should include Openbox, lxqt-panel, lxqt-config, etc
 * lxappearance - used for setting the GTK theme, icons, cursors, and fonts
 * qt5-style-plugins - (name varies per distro) provides the option to use GTK theme for LXQt's widget setting
