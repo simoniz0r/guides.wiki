@@ -1,7 +1,5 @@
-This is a quick guide for customizing LXQt.
+Welcome to simonizor's Wiki
 
-Screenshots of my desktop:
+[LXQt Customization](https://github.com/simoniz0r/lxqt-customization-guide/wiki/Customizing-LXQt)
 
-![screenshot](https://github.com/simoniz0r/lxqt-customization-guide/raw/master/screenshots/full-desktop.png)
-
-![screenshot2](https://github.com/simoniz0r/lxqt-customization-guide/raw/master/screenshots/full-desktop2.png)
+[Tumbleweed Start Guide](https://github.com/simoniz0r/lxqt-customization-guide/wiki/Tumbleweed)
