@@ -30,7 +30,7 @@ A prompt will show asking you to replace installed packages with packages from P
 
 ### Installing Packages From The openSUSE Build Service
 
-The openSUSE Build Service is a great resource for finding packages that are not available in the default repos.  I recommend using a wrapper script I have created, [zyp](https://software.opensuse.org/package/zyp), to install packages from the OBS.  If you prefer a GUI tool for doing this, I've also created [osc-easy-install](https://github.com/simoniz0r/osc-easy-install) which uses `zenity` to provide a GUI for installing packages from the OBS.
+The [openSUSE Build Service](https://build.opensuse.org) is a great resource for finding packages that are not available in the default repos.  I recommend using a wrapper script I have created, [zyp](https://software.opensuse.org/package/zyp), to install packages from the OBS.  If you prefer a GUI tool for doing this, I've also created [osc-easy-install](https://github.com/simoniz0r/osc-easy-install) which uses `zenity` to provide a GUI for installing packages from the OBS.
 
 ### Discord Packages
 
