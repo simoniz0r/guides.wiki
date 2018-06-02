@@ -8,6 +8,12 @@
 </details>
 <br/>
 
-[Tumbleweed Start Guide](https://github.com/simoniz0r/guides/wiki/Tumbleweed)
+<details> 
+  <summary><a href="https://github.com/simoniz0r/guides/wiki/Tumbleweed-Start-Guide">Tumbleweed Start Guide</a></summary>
+<p><li><a href="https://github.com/simoniz0r/guides/wiki/Installing-Tumbleweed">Installing Tumbleweed</a></li>
+<li><a href="https://github.com/simoniz0r/guides/wiki/Tumbleweed-Post-Install">Tumbleweed Post Install</a></li>
+<li><a href="https://github.com/simoniz0r/guides/wiki/Tumbleweed-openSUSE-Build-Service">Tumbleweed OBS</a></li></p> 
+</details>
+<br/>
 
 [simonizor.net](https://www.simonizor.net)
