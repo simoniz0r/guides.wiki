@@ -10,7 +10,7 @@
 
 <details> 
   <summary><a href="https://github.com/simoniz0r/guides/wiki/Tumbleweed">Tumbleweed Start Guide</a></summary>
-<p><li><a href="https://github.com/simoniz0r/guides/wiki/Installing-Tumbleweed">Installing Tumbleweed</a></li>
+<p><li><a href="https://github.com/simoniz0r/guides/wiki/Tumbleweed-Install">Tumbleweed Install</a></li>
 <li><a href="https://github.com/simoniz0r/guides/wiki/Tumbleweed-Post-Install">Tumbleweed Post Install</a></li>
 <li><a href="https://github.com/simoniz0r/guides/wiki/Tumbleweed-openSUSE-Build-Service">Tumbleweed OBS</a></li></p> 
 </details>
