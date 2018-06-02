@@ -1,5 +1,12 @@
 [Customizing LXQt](https://github.com/simoniz0r/guides/wiki/Customizing-LXQt)
 
+<details> 
+  <summary>More LXQt</summary>
+   <p> <li><a href="https://github.com/simoniz0r/guides/wiki/LXQt-Appearance-Settings">LXQt Qt5 Settings</a></li>
+<li><a href="https://github.com/simoniz0r/guides/wiki/GTK-Settings">GTK Settings</a></li></p> 
+</details>
+<br/>
+
 [openSUSE Tumbleweed](https://github.com/simoniz0r/guides/wiki/Tumbleweed)
 
 [simonizor.net](https://www.simonizor.net)
