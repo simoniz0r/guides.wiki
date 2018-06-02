@@ -1,3 +1,5 @@
+[Home](https://github.com/simoniz0r/guides/wiki)
+
 <details> 
   <summary><a href="https://github.com/simoniz0r/guides/wiki/Customizing-LXQt">Customizing LXQt</a></summary>
 <p><li><a href="https://github.com/simoniz0r/guides/wiki/Customizing-LXQt">Required Packages</a></li>
