@@ -1,4 +1,4 @@
-|**[Tumbleweed Start Guide](https://github.com/simoniz0r/guides/wiki/Tumbleweed)**|
+|**Tumbleweed Start Guide**|
 |---|
 |**[Installing Tumbleweed](https://github.com/simoniz0r/guides/wiki/Installing-Tumbleweed)**|
 |**[Tumbleweed Post Install](https://github.com/simoniz0r/guides/wiki/Tumbleweed-Post-Install)**|
