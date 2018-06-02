@@ -2,7 +2,7 @@
 |---|
 |**Required Packages**|
 |**[Qt5 Settings](https://github.com/simoniz0r/guides/wiki/LXQt-Appearance-Settings)**|
-|**[GTK Settings](https://github.com/simoniz0r/guides/wiki/GTK-Settings)**|
+|**[GTK Settings](https://github.com/simoniz0r/guides/wiki/LXQt-GTK-Settings)**|
 
 * lxqt - metapackage that provides entire LXQt DE which should include Openbox, lxqt-panel, lxqt-config, etc
 * lxappearance - used for setting the GTK theme, icons, cursors, and fonts
