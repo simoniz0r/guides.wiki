@@ -1,8 +1,8 @@
 |**[Tumbleweed Start Guide](https://github.com/simoniz0r/guides/wiki/Tumbleweed)**|
 |---|
-|**[Tumbleweed Install](https://github.com/simoniz0r/guides/wiki/Tumbleweed-Install)**|
-|**Tumbleweed Post Install**|
-|**[Tumbleweed OBS](https://github.com/simoniz0r/guides/wiki/Tumbleweed-openSUSE-Build-Service)**|
+|**[Install](https://github.com/simoniz0r/guides/wiki/Tumbleweed-Install)**|
+|**Post Install**|
+|**[openSUSE Build Service](https://github.com/simoniz0r/guides/wiki/Tumbleweed-openSUSE-Build-Service)**|
 
 ### Keeping Tumbleweed Updated
 
