@@ -1,1 +1,0 @@
-[simonizor.net](https://www.simonizor.net)
