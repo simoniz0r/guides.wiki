@@ -4,12 +4,12 @@
 |**[Post Install](https://github.com/simoniz0r/guides/wiki/Tumbleweed-Post-Install)**|
 |**[openSUSE Build Service](https://github.com/simoniz0r/guides/wiki/Tumbleweed-openSUSE-Build-Service)**|
 
-***[Read this page before deciding to install openSUSE Tumbleweed](https://en.opensuse.org/Portal:Tumbleweed)***
+***<a target="_blank" href="https://en.opensuse.org/Portal:Tumbleweed">Read this page before deciding to install openSUSE Tumbleweed</a>***
 
 More relevant information:
 
-[openSUSE Leap Start-Up Guide](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/index.html)
+<a target="_blank" href="https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/index.html">openSUSE Leap Start-Up Guide</a>
 
-[openSUSE Leap Reference Guide](https://doc.opensuse.org/documentation/leap/reference/html/book.opensuse.reference/index.html)
+<a target="_blank" href="https://doc.opensuse.org/documentation/leap/reference/html/book.opensuse.reference/index.html">openSUSE Leap Reference Guide</a>
 
-[docs.opensuse.org](https://docs.opensuse.org)
+<a target="_blank" href="https://docs.opensuse.org">docs.opensuse.org</a>
