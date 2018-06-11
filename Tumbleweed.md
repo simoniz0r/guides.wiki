@@ -8,7 +8,7 @@
 
 More relevant information:
 
-[openSUSE Leap Startup Guide](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/index.html)
+[openSUSE Leap Start-Up Guide](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/index.html)
 
 [openSUSE Leap Reference Guide](https://doc.opensuse.org/documentation/leap/reference/html/book.opensuse.reference/index.html)
 
