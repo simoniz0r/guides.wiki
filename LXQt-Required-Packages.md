@@ -6,6 +6,7 @@
 
 * lxqt - metapackage that provides entire LXQt DE which should include Openbox, lxqt-panel, lxqt-config, etc
 * lxappearance - used for setting the GTK theme, icons, cursors, and fonts
+* lxappearance-obconf - used to get settings for window border in lxappearance
 * qt5-style-plugins - (name varies per distro) provides the option to use GTK theme for LXQt's widget setting
 * compton - compositor for screen effects and reducing tearing
 * compton-conf - (optional) for GUI compton config
