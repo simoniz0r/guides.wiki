@@ -17,3 +17,10 @@ To add the Packman repo that contains media codecs, open up YaST from your menu 
 After adding the Packman repo, open up `Software Management` from YaST.  In `Software Management` click the `View` button and then click `Repositories`.  From the `Repositories` tab, click on Packman, then click on the link at the top that says `Switch system packages to the versions in this repository (Packman Repository)`.  
 
 A prompt will show asking you to replace installed packages with packages from Packman.  This is fine to do.  The Packman repository is one of the few repositories which replacing packages in this manner should never cause issues.  Click `Accept` to finish installing the new packages from the Packman repo.
+
+If the above fails or you would prefer using the command line for this, do the following commands:
+
+```
+sudo zypper ar -cfp 90 http://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Tumbleweed/ packman
+sudo zypper inr
+```
