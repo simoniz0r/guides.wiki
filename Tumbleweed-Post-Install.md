@@ -12,7 +12,12 @@ When running openSUSE Tumbleweed, ***always*** use the dist-upgrade method to in
 
 You may find that some media files fail to play after installing openSUSE.  This is most likely because openSUSE is not able to include codecs such as h.264 due to licensing issues.  Fortunately, installing these codecs is pretty easy to do.
 
-To add the Packman repo that contains media codecs, open up YaST from your menu (or launch it using `xdg-su -c /sbin/yast2`).  Click on `Software Repositories` in YaST.  In `Software Repositories`, click `Add`, click `Community Repositories`, click `Next`, check `Packman`, and then click `OK`.
+To add the Packman repo that contains media codecs, open up YaST from your menu (or launch it using `xdg-su -c /sbin/yast2`).  
+
+- Click on `Software Repositories` in YaST
+- In `Software Repositories` click the `Add` button
+- Click `Community Repositories` and click the `Next` button
+- Check `Packman` and then click the `OK` button
 
 After adding the Packman repo, open up `Software Management` from YaST.  In `Software Management` click the `View` button and then click `Repositories`.  From the `Repositories` tab, click on Packman, then click on the link at the top that says `Switch system packages to the versions in this repository (Packman Repository)`.  
 
